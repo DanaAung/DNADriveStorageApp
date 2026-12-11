@@ -2,6 +2,8 @@
 
 A modern, full-stack cloud storage and file management platform inspired by Google Drive. Built with Next.js (App Router), TypeScript, Tailwind CSS, and Supabase for authentication, PostgreSQL database storage, and object file storage.
 
+**Live Demo: **https://dna-drive-storage-app.vercel.app
+
 ## Features
 
 - **Email & Password Authentication:** Secure user sign-up and sign-in powered by Supabase Auth.
